@@ -4,6 +4,8 @@ A desktop app that reads TinyPie, a small teaching language, one line at a time.
 
 Built by Luke Hale and Jonathan Agamez as a college project in Spring 2026. The original repository, with the full commit history, is [hale042/TinyPie](https://github.com/hale042/TinyPie).
 
+Claude helped prepare this copy (README and screenshots). The project code is unchanged from the original repository.
+
 ![Source code, token list and parse tree side by side](screenshots/parse-tree.png)
 
 ## Who built what
